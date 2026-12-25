@@ -1,14 +1,28 @@
-# Let's Dutch It (web)
+# Let's Dutch It (Split-Slip)
 
-A static, no-build version of Let's Dutch It — itemized bill splitting with GST handling,
-who-paid tracking, and a settle-up ledger. Pure HTML/CSS/JS, works straight from
-GitHub Pages with no install step.
+An itemized bill-splitting application engineered to handle proportional GST calculations, multi-payer tracking, and automated settle-up ledgers.
 
-Data is saved in the browser's local storage, so it stays on whichever device opens
-the page (not synced between devices).
+## Full-Stack Architecture and Tech Stack
 
-## Files
+Originally architected as a modular monorepo with separate backend, mobile, and shared API packages:
 
-- `index.html` — page structure
-- `style.css` — styling
-- `app.js` — all app logic (state, calculations, rendering, localStorage)
+- Languages: TypeScript, JavaScript, HTML5, CSS3, and Shell scripting
+- Frontend and Mobile: React, React Native with Expo Router, and Tailwind CSS / UI component primitives
+- Backend and API Layer: Node.js API server, OpenAPI specifications, Orval code generation, and Zod schema validation
+- Database and Tooling: Drizzle ORM, pnpm workspaces, and Vite
+
+## Static Web Deployment
+
+To make the application immediately accessible on GitHub Pages without requiring a live backend server or package installation, the core client logic was compiled into a standalone web bundle (`index.html`, `style.css`, and `app.js`) using browser `localStorage` for offline state persistence.
+
+## Core Functionality
+
+1. Itemized Expense Allocation: Assigns individual receipt items across specific participants rather than forcing flat equal splits.
+2. Proportional GST Calculation: Computes and distributes Goods and Services Tax accurately based on each participant's itemized subtotal.
+3. Settle-Up Ledger: Tracks upfront payers and calculates the minimum transfers required to balance group expenses.
+
+## Repository Files
+
+- `index.html`: Semantic application structure and layout
+- `style.css`: Responsive interface styling
+- `app.js`: Client-side calculation engine, state management, and `localStorage` persistence
