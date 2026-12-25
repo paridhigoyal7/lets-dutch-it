@@ -4,7 +4,7 @@ An itemized bill-splitting application engineered to handle proportional GST cal
 
 ## Full-Stack Architecture and Tech Stack
 
-Originally architected as a modular monorepo with separate backend, mobile, and shared API packages:
+Originally architected via AI-assisted workflows in Replit as a modular monorepo with separate backend, mobile, and shared API packages:
 
 - Languages: TypeScript, JavaScript, HTML5, CSS3, and Shell scripting
 - Frontend and Mobile: React, React Native with Expo Router, and Tailwind CSS / UI component primitives
